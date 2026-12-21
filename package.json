@@ -4,7 +4,7 @@
     "build": "slidev build"
   },
   "dependencies": {
-    "@slidev/cli": "^0.46.3",
+    "@slidev/cli": "^53.5.2",
     "@slidev/theme-bricks": "^0.0.2",
     "@slidev/theme-default": "^0.21.2",
     "@slidev/theme-seriph": "^0.21.3",
